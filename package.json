@@ -1,0 +1,40 @@
+{
+  "dependencies": {
+    "@google-analytics/data": "^6.0.0",
+    "@supabase/supabase-js": "^2.106.0",
+    "@vitejs/plugin-react": "^6.0.1",
+    "bootstrap": "^5.3.8",
+    "concurrently": "^9.2.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "firebase": "^12.12.1",
+    "firebase-admin": "^13.8.0",
+    "google-trends-api": "^4.9.2",
+    "multer": "^2.1.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-router-dom": "^7.14.2",
+    "recharts": "^3.8.1",
+    "vite": "^8.0.9"
+  },
+  "name": "coursework",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "server": "nodemon server/server.js",
+    "client": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "seed": "node seed.js",
+    "seed:orders": "node seed.js --orders-only"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

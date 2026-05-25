@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+.env.local
+server/firebase-credentials.json
+.DS_Store
+server/ga-service-account.json
